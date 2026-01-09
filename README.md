@@ -18,8 +18,9 @@
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KIShan-GIth&layout=compact&theme=radical&hide_border=true)
 
 ## 🔥 Currently Working On
+- Online Foode Delivery Application  project 
 - Movie API (React + Spring Boot + MongoDB)
-- 5G RAN projects @ Capgemini
+  
 - LeetCode grinding for FAANG
 
 **⚡ Fun fact:** Grinding DSA daily for system design interviews!
